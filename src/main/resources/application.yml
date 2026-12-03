@@ -2,7 +2,7 @@ server:
   port: 8011
 spring:
   datasource: 
-     url: jdbc:mysql://localhost:3306/db_excel?rewriteBatchedStatements=true
+     url: jdbc:mysql://localhost:3306/data_wh?rewriteBatchedStatements=true
      username: root
      password: 184703
      hikari:
@@ -15,7 +15,7 @@ spring:
           "[batch_size]": 20
           "[order_inserts]": true
           "[order_updates]": true
-    show-sql: true
+    show-sql: false
   servlet:
     multipart:
       max-file-size: 500MB
